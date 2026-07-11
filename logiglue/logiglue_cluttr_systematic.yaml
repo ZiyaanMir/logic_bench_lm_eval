@@ -1,0 +1,39 @@
+dataset_path: logicreasoning/logi_glue
+dataset_name: cluttr_systematic
+task: logiglue_cluttr_systematic
+output_type: multiple_choice
+test_split: test
+num_fewshot: 0
+doc_to_text: "Context: {{context}}\nQuestion: {{question}}\nAnswer: "
+doc_to_choice:
+  [
+    "brother",
+    "grandson",
+    "daughter-in-law",
+    "father",
+    "father-in-law",
+    "sister",
+    "daughter",
+    "niece",
+    "nephew",
+    "son",
+    "mother",
+    "grandmother",
+    "uncle",
+    "son-in-law",
+    "mother-in-law",
+    "grandfather",
+    "aunt",
+    "granddaughter",
+  ]
+doc_to_target: "{{answer_text}}"
+# formats: mcqa
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: acc_norm
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

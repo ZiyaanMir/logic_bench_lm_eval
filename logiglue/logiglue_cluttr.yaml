@@ -1,0 +1,20 @@
+dataset_path: logicreasoning/logi_glue
+dataset_name: cluttr
+task: logiglue_cluttr
+output_type: multiple_choice
+test_split: test
+num_fewshot: 0
+doc_to_text: "{{context}}\nQuestion: {{question}}\nAnswer: "
+doc_to_choice:
+  ["son", "daughter", "mother", "grandson", "father", "mother-in-law"]
+doc_to_target: "{{answer_text}}"
+# formats: mcqa
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: acc_norm
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

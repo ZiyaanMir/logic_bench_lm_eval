@@ -1,0 +1,19 @@
+dataset_path: logicreasoning/logi_glue
+dataset_name: anli
+task: logiglue_anli
+output_type: multiple_choice
+test_split: test
+num_fewshot: 0
+doc_to_text: "{{context}}\nQuestion: {{question}}\nOptions:\n- entailment\n- neutral\n- contradiction\nPlease select the correct option.\nAnswer: "
+doc_to_choice: ["entailment", "neutral", "contradiction"]
+doc_to_target: "{{answer_text}}"
+# formats: mcqa
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: acc_norm
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

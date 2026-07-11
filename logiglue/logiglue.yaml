@@ -1,0 +1,36 @@
+group: logiglue
+task:
+  - logiglue_logiqa2
+  - logiglue_rulebert_union_rules
+  - logiglue_alpha_nli
+  - logiglue_anli
+  - logiglue_babi_task_15
+  - logiglue_babi_task_16
+  - logiglue_bigbench_logical_args
+  - logiglue_bigbench_deduction
+  - logiglue_birdelectricity
+  - logiglue_cluttr
+  - logiglue_cluttr_systematic
+  - logiglue_folio
+  - logiglue_logiqa
+  - logiglue_logicnli
+  - logiglue_natlang
+  - logiglue_prontoqa
+  - logiglue_proofwriter
+  - logiglue_reclor
+  - logiglue_rulebert
+  - logiglue_wanli
+  - logiglue_winologic
+aggregate_metric_list:
+  - metric: acc
+    aggregation: mean
+    weight_by_size: false
+  - metric: acc_norm
+    aggregation: mean
+    weight_by_size: false
+metadata:
+  version: 1.0
+
+  # - logiglue_abduction_animal
+  # - logiglue_abduction_person
+  # - logiglue_adv
