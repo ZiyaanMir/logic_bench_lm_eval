@@ -1,0 +1,62 @@
+group: logicbench
+tasks:
+  - bqa_first_order_logic_bidirectional_dilemma
+  - bqa_first_order_logic_constructive_dilemma
+  - bqa_first_order_logic_destructive_dilemma
+  - bqa_first_order_logic_disjunctive_syllogism
+  - bqa_first_order_logic_existential_generalization
+  - bqa_first_order_logic_hypothetical_syllogism
+  - bqa_first_order_logic_modus_ponens
+  - bqa_first_order_logic_modus_tollens
+  - bqa_first_order_logic_universal_instantiation
+  - bqa_non_monotonic_logic_default_reasoning_default
+  - bqa_non_monotonic_logic_default_reasoning_irr
+  - bqa_non_monotonic_logic_default_reasoning_open
+  - bqa_non_monotonic_logic_default_reasoning_several
+  - bqa_non_monotonic_logic_reasoning_about_exceptions_1
+  - bqa_non_monotonic_logic_reasoning_about_exceptions_2
+  - bqa_non_monotonic_logic_reasoning_about_exceptions_3
+  - bqa_non_monotonic_logic_reasoning_about_priority
+  - bqa_propositional_logic_bidirectional_dilemma
+  - bqa_propositional_logic_commutation
+  - bqa_propositional_logic_constructive_dilemma
+  - bqa_propositional_logic_destructive_dilemma
+  - bqa_propositional_logic_disjunctive_syllogism
+  - bqa_propositional_logic_hypothetical_syllogism
+  - bqa_propositional_logic_material_implication
+  - bqa_propositional_logic_modus_tollens
+  - mcqa_first_order_logic_bidirectional_dilemma
+  - mcqa_first_order_logic_constructive_dilemma
+  - mcqa_first_order_logic_destructive_dilemma
+  - mcqa_first_order_logic_disjunctive_syllogism
+  - mcqa_first_order_logic_existential_generalization
+  - mcqa_first_order_logic_hypothetical_syllogism
+  - mcqa_first_order_logic_modus_ponens
+  - mcqa_first_order_logic_modus_tollens
+  - mcqa_first_order_logic_universal_instantiation
+  - mcqa_non_monotonic_logic_default_reasoning_default
+  - mcqa_non_monotonic_logic_default_reasoning_irr
+  - mcqa_non_monotonic_logic_default_reasoning_open
+  - mcqa_non_monotonic_logic_default_reasoning_several
+  - mcqa_non_monotonic_logic_reasoning_about_exceptions_1
+  - mcqa_non_monotonic_logic_reasoning_about_exceptions_2
+  - mcqa_non_monotonic_logic_reasoning_about_exceptions_3
+  - mcqa_non_monotonic_logic_reasoning_about_priority
+  - mcqa_propositional_logic_bidirectional_dilemma
+  - mcqa_propositional_logic_commutation
+  - mcqa_propositional_logic_constructive_dilemma
+  - mcqa_propositional_logic_destructive_dilemma
+  - mcqa_propositional_logic_disjunctive_syllogism
+  - mcqa_propositional_logic_hypothetical_syllogism
+  - mcqa_propositional_logic_material_implication
+  - mcqa_propositional_logic_modus_tollens
+
+aggregate_metric_list:
+  - metric: acc
+    aggregation: mean
+    weight_by_size: false
+  - metric: acc_norm
+    aggregation: mean
+    weight_by_size: false
+metadata:
+  version: 1.0

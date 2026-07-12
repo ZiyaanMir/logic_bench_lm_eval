@@ -1,7 +1,7 @@
 task: bqa_first_order_logic_constructive_dilemma
 dataset_path: json
 dataset_kwargs:
- data_files: D:\logic_bench\logicbench_bqa_first_order_logic/constructive_dilemma.jsonl
+ data_files: /exports/eddie/scratch/s2874947/logic_bench/logicbench_bqa_first_order_logic/constructive_dilemma.jsonl
 
 output_type: multiple_choice
 test_split: train

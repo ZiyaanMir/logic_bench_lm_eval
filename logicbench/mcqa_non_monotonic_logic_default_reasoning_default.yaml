@@ -1,7 +1,7 @@
 task: mcqa_non_monotonic_logic_default_reasoning_default
 dataset_path: json
 dataset_kwargs:
- data_files: D:\logic_bench\logicbench_mcqa_non_monotonic_logic/default_reasoning_default.jsonl
+ data_files: /exports/eddie/scratch/s2874947/logic_bench/logicbench_mcqa_non_monotonic_logic/default_reasoning_default.jsonl
 
 output_type: multiple_choice
 test_split: train

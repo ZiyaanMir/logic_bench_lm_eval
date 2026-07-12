@@ -1,7 +1,7 @@
 task: bqa_propositional_logic_disjunctive_syllogism
 dataset_path: json
 dataset_kwargs:
- data_files: D:\logic_bench\logicbench_bqa_propositional_logic/disjunctive_syllogism.jsonl
+ data_files: /exports/eddie/scratch/s2874947/logic_bench/logicbench_bqa_propositional_logic/disjunctive_syllogism.jsonl
 
 output_type: multiple_choice
 test_split: train

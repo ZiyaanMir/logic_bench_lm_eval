@@ -1,7 +1,7 @@
 task: bqa_first_order_logic_modus_tollens
 dataset_path: json
 dataset_kwargs:
- data_files: D:\logic_bench\logicbench_bqa_first_order_logic/modus_tollens.jsonl
+ data_files: /exports/eddie/scratch/s2874947/logic_bench/logicbench_bqa_first_order_logic/modus_tollens.jsonl
 
 output_type: multiple_choice
 test_split: train

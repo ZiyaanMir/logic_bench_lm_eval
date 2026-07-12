@@ -1,7 +1,7 @@
 task: bqa_non_monotonic_logic_default_reasoning_irr
 dataset_path: json
 dataset_kwargs:
- data_files: D:\logic_bench\logicbench_bqa_non_monotonic_logic/default_reasoning_irr.jsonl
+ data_files: /exports/eddie/scratch/s2874947/logic_bench/logicbench_bqa_non_monotonic_logic/default_reasoning_irr.jsonl
 
 output_type: multiple_choice
 test_split: train

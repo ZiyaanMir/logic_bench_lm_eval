@@ -6,7 +6,7 @@ test_split: test
 num_fewshot: 0
 doc_to_text: "{{context}}\nQuestion: {{question}}\nOptions:\n{% for c in choices %}- {{c}}\n{% endfor %}Please select the correct option.\nAnswer:"
 doc_to_choice: "{{choices}}"
-doc_to_target: answer_choice
+doc_to_target: "{{answer_text}}"
 # formats: mcqa
 metric_list:
   - metric: acc
