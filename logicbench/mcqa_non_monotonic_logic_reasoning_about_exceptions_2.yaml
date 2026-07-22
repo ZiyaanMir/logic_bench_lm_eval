@@ -1,7 +1,7 @@
 task: mcqa_non_monotonic_logic_reasoning_about_exceptions_2
 dataset_path: json
 dataset_kwargs:
- data_files: /exports/eddie/scratch/s2874947/logic_bench/logicbench_mcqa_non_monotonic_logic/reasoning_about_exceptions_2.jsonl
+  data_files: /projects/u6ku/ziyaan.u6ku/evaluation/logic_bench/logicbench_mcqa_non_monotonic_logic/reasoning_about_exceptions_2.jsonl
 
 output_type: multiple_choice
 test_split: train
