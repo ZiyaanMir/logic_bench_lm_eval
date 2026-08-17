@@ -1,7 +1,7 @@
-task: bqa_propositional_logic_modus_tollens
+﻿task: bqa_propositional_logic_modus_tollens
 dataset_path: json
 dataset_kwargs:
-  data_files: /projects/u6ku/ziyaan.u6ku/evaluation/logic_bench/logicbench_bqa_propositional_logic/modus_tollens.jsonl
+  data_files: /exports/eddie/scratch/s2874947/lmeval-venv/lib/python3.10/site-packages/lm_eval/tasks/logic_bench_lm_eval/logic_bench/logicbench_bqa_propositional_logic/modus_tollens.jsonl
 
 output_type: multiple_choice
 test_split: train

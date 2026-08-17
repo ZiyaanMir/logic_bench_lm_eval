@@ -1,7 +1,7 @@
-task: mcqa_non_monotonic_logic_default_reasoning_default
+﻿task: mcqa_non_monotonic_logic_default_reasoning_default
 dataset_path: json
 dataset_kwargs:
-  data_files: /projects/u6ku/ziyaan.u6ku/evaluation/logic_bench/logicbench_mcqa_non_monotonic_logic/default_reasoning_default.jsonl
+  data_files: /exports/eddie/scratch/s2874947/lmeval-venv/lib/python3.10/site-packages/lm_eval/tasks/logic_bench_lm_eval/logic_bench/logicbench_mcqa_non_monotonic_logic/default_reasoning_default.jsonl
 
 output_type: multiple_choice
 test_split: train

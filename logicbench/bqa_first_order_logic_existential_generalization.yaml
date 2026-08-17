@@ -1,7 +1,7 @@
-task: bqa_first_order_logic_existential_generalization
+﻿task: bqa_first_order_logic_existential_generalization
 dataset_path: json
 dataset_kwargs:
-  data_files: /projects/u6ku/ziyaan.u6ku/evaluation/logic_bench/logicbench_bqa_first_order_logic/existential_generalization.jsonl
+  data_files: /exports/eddie/scratch/s2874947/lmeval-venv/lib/python3.10/site-packages/lm_eval/tasks/logic_bench_lm_eval/logic_bench/logicbench_bqa_first_order_logic/existential_generalization.jsonl
 
 output_type: multiple_choice
 test_split: train
